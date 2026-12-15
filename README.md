@@ -17,8 +17,8 @@
 I build **interpretable deep-learning systems for high-dimensional signal data** — models that are
 accurate *and* can say which physiological features drove the decision.
 
-- 🧠 PhD candidate in Cognitive Science at ICSS, defense scheduled for **November 2026** — interpretable deep
-  learning for early detection of Mild Cognitive Impairment and Alzheimer's disease from EEG.
+- 🧠 PhD in Cognitive Science (Cognitive Modeling) at ICSS, defended in **November 2026**. My research focused on interpretable
+  deep learning for detecting mild cognitive impairment from EEG.
 - 🔬 5+ years across the full ML lifecycle: data pipelines → feature engineering → architecture →
   training → evaluation → explainability. Transformers, attention, graph neural networks, CNN/LSTM.
 - 🌊 Before neuroscience, five years as a processing geophysicist on large-scale seismic data —
@@ -30,7 +30,7 @@ accurate *and* can say which physiological features drove the decision.
 | Project | What it does |
 | --- | --- |
 | **Metis-Auto** (team project, private) | LLM model router for a production Persian chatbot platform: a fine-tuned classifier predicts topic and difficulty and sends each message to the cheapest model that still answers well. 18% to 44% lower answering-model cost on a replay of real traffic; 87% difficulty accuracy on an unseen month (baseline 75%). FastAPI + Docker. |
-| **[eegkit](https://github.com/HadiAzizpourLindi/eeg-toolkit)** | Minimal, non-destructive EEG preprocessing: raw recording → deep-learning-ready `(epochs, channels, samples)` tensor plus a provenance manifest. Montage is never hard-coded, mains frequency is measured rather than assumed, ICA is off by default at every stage. 157 tests, CI green. |
+| **[eegkit](https://github.com/HadiAzizpourLindi/eeg-toolkit)** | Minimal, non-destructive EEG preprocessing: raw recording → deep-learning-ready `(epochs, channels, samples)` tensor plus a provenance manifest. Montage is never hard-coded, mains frequency is measured rather than assumed, ICA is off by default at every stage. Supports participant-disjoint train/test splits and warns about possible repeat sessions. |
 | **[seiskit](https://github.com/HadiAzizpourLindi/seiskit)** | Exploration seismic processing toolkit — SEG-Y in, migrated section out. On PyPI: `pip install seiskit`. |
 | **[NeuroBeats](https://neurobeatsclinical.netlify.app/)** | Binaural beat generator that runs in the browser with the Web Audio API. |
 
@@ -52,7 +52,6 @@ Hankel/frequency-domain SVD in the F-X domain (Tehran 2012 & 2014, Istanbul 2012
 
 ### Currently
 
-- Finishing the dissertation — defense scheduled for **November 2026**
 - Completed the Rahnema College Machine Learning & AI Engineering Bootcamp (Nov 2026)
 - Building a feature-extraction library on top of `eegkit`: nonlinear dynamics, coherence, graph metrics
 - Open to **machine learning and AI engineering** roles: LLM systems, signal and time-series analytics, biomedical AI
